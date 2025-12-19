@@ -1,0 +1,11 @@
+name,year,selling_price,km_driven,fuel,seller_type,transmission,owner,mileage,engine,max_power,torque,seats
+Maruti Swift VDI,2015,450000,70000,Diesel,Individual,Manual,First Owner,23.4 kmpl,1248 CC,74 bhp,190Nm@ 2000rpm,5
+Maruti Wagon R LXI CNG,2011,210000,7000,Petrol,Individual,Manual,First Owner,26.6 km/kg,998 CC,58.16 bhp,78Nm@ 3500rpm,5
+Hyundai Verna 1.6 SX,2017,600000,47500,Diesel,Individual,Manual,Second Owner,21.0 kmpl,1582 CC,126.2 bhp,260Nm@ 1900rpm,5
+Maruti Vitara Brezza ZDi Plus,2018,850000,32000,Diesel,Dealer,Manual,First Owner,24.29 kmpl,1248 CC,90 bhp,200Nm@ 1750rpm,5
+Honda City 1.5 V,2014,550000,64000,Petrol,Individual,Manual,First Owner,17.4 kmpl,1498 CC,117.3 bhp,145Nm@ 4600rpm,5
+Tata Tiago Revotron XZ,2019,400000,22000,Petrol,Individual,Manual,First Owner,23.84 kmpl,1199 CC,84 bhp,114Nm@ 3500rpm,5
+Toyota Innova 2.5 VX (Diesel) 7 Seater,2010,650000,90000,Diesel,Individual,Manual,Second Owner,12.99 kmpl,2494 CC,100.6 bhp,200Nm@ 1400rpm,7
+Hyundai i20 Active 1.2 SX,2016,475000,56000,Petrol,Dealer,Manual,First Owner,17.19 kmpl,1197 CC,81.83 bhp,114Nm@ 4000rpm,5
+Mahindra XUV500 W8 AWD,2013,750000,82000,Diesel,Individual,Manual,Third Owner,15.1 kmpl,2179 CC,140 bhp,320Nm@ 2000rpm,7
+Renault Kwid RXT,2019,300000,15000,Petrol,Individual,Manual,First Owner,22.3 kmpl,999 CC,67 bhp,91Nm@ 4250rpm,5
